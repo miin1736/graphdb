@@ -1,0 +1,33 @@
+# Django
+*.pyc
+__pycache__/
+*.log
+db.sqlite3
+.env
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Docker Volumes
+volumes/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Test
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Data
+data/*.csv
+data/*.json
+!data/sample_papers.json

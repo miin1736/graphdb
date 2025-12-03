@@ -1,0 +1,152 @@
+[
+  {
+    "paper_id": "paper_001",
+    "title": "Attention Is All You Need",
+    "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms.",
+    "authors": ["Ashish Vaswani", "Noam Shazeer", "Niki Parmar"],
+    "year": 2017,
+    "venue": "NeurIPS",
+    "citations_count": 85000,
+    "citations": []
+  },
+  {
+    "paper_id": "paper_002",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers",
+    "abstract": "We introduce BERT, a new language representation model which stands for Bidirectional Encoder Representations from Transformers. BERT is designed to pre-train deep bidirectional representations by jointly conditioning on both left and right context.",
+    "authors": ["Jacob Devlin", "Ming-Wei Chang"],
+    "year": 2019,
+    "venue": "NAACL",
+    "citations_count": 65000,
+    "citations": ["paper_001"]
+  },
+  {
+    "paper_id": "paper_003",
+    "title": "GPT-3: Language Models are Few-Shot Learners",
+    "abstract": "We demonstrate that scaling up language models greatly improves task-agnostic, few-shot performance. We train GPT-3, an autoregressive language model with 175 billion parameters.",
+    "authors": ["Tom Brown", "Benjamin Mann"],
+    "year": 2020,
+    "venue": "NeurIPS",
+    "citations_count": 45000,
+    "citations": ["paper_001", "paper_002"]
+  },
+  {
+    "paper_id": "paper_004",
+    "title": "Graph Attention Networks",
+    "abstract": "We present graph attention networks (GATs), novel neural network architectures that operate on graph-structured data, leveraging masked self-attentional layers.",
+    "authors": ["Petar Veličković", "Guillem Cucurull"],
+    "year": 2018,
+    "venue": "ICLR",
+    "citations_count": 12000,
+    "citations": ["paper_001"]
+  },
+  {
+    "paper_id": "paper_005",
+    "title": "GraphSAGE: Inductive Representation Learning on Large Graphs",
+    "abstract": "We present GraphSAGE, a general inductive framework that leverages node feature information to efficiently generate node embeddings for previously unseen data.",
+    "authors": ["William Hamilton", "Rex Ying", "Jure Leskovec"],
+    "year": 2017,
+    "venue": "NeurIPS",
+    "citations_count": 9500,
+    "citations": []
+  },
+  {
+    "paper_id": "paper_006",
+    "title": "Graph Neural Networks: A Review of Methods and Applications",
+    "abstract": "This paper provides a comprehensive review of graph neural networks (GNNs) in data mining and machine learning fields. We propose a new taxonomy to divide the state-of-the-art GNNs into different categories.",
+    "authors": ["Jie Zhou", "Ganqu Cui"],
+    "year": 2020,
+    "venue": "AI Open",
+    "citations_count": 8500,
+    "citations": ["paper_004", "paper_005"]
+  },
+  {
+    "paper_id": "paper_007",
+    "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+    "abstract": "Neural machine translation is a recently proposed approach to machine translation. We conjecture that the use of a fixed-length vector is a bottleneck in improving the performance of this basic encoder-decoder architecture.",
+    "authors": ["Dzmitry Bahdanau", "Kyunghyun Cho", "Yoshua Bengio"],
+    "year": 2015,
+    "venue": "ICLR",
+    "citations_count": 35000,
+    "citations": []
+  },
+  {
+    "paper_id": "paper_008",
+    "title": "ResNet: Deep Residual Learning for Image Recognition",
+    "abstract": "We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs.",
+    "authors": ["Kaiming He", "Xiangyu Zhang"],
+    "year": 2016,
+    "venue": "CVPR",
+    "citations_count": 95000,
+    "citations": []
+  },
+  {
+    "paper_id": "paper_009",
+    "title": "Vision Transformer: An Image is Worth 16x16 Words",
+    "abstract": "We show that a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data, Vision Transformer attains excellent results.",
+    "authors": ["Alexey Dosovitskiy", "Lucas Beyer"],
+    "year": 2021,
+    "venue": "ICLR",
+    "citations_count": 28000,
+    "citations": ["paper_001", "paper_008"]
+  },
+  {
+    "paper_id": "paper_010",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters. However, their ability to access and precisely manipulate knowledge is still limited. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG).",
+    "authors": ["Patrick Lewis", "Ethan Perez"],
+    "year": 2020,
+    "venue": "NeurIPS",
+    "citations_count": 5500,
+    "citations": ["paper_002", "paper_003"]
+  },
+  {
+    "paper_id": "paper_011",
+    "title": "Graph Convolutional Networks for Text Classification",
+    "abstract": "We explore graph convolutional networks for text classification. We build a single text graph for a corpus based on word co-occurrence and document word relations.",
+    "authors": ["Liang Yao", "Chengsheng Mao"],
+    "year": 2019,
+    "venue": "AAAI",
+    "citations_count": 3200,
+    "citations": ["paper_004", "paper_005"]
+  },
+  {
+    "paper_id": "paper_012",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "abstract": "We present Sentence-BERT (SBERT), a modification of BERT that uses siamese and triplet network structures to derive semantically meaningful sentence embeddings.",
+    "authors": ["Nils Reimers", "Iryna Gurevych"],
+    "year": 2019,
+    "venue": "EMNLP",
+    "citations_count": 4800,
+    "citations": ["paper_002"]
+  },
+  {
+    "paper_id": "paper_013",
+    "title": "Knowledge Graph Embedding: A Survey of Approaches and Applications",
+    "abstract": "Knowledge graph embedding aims to project entities and relations into continuous vector spaces. In this paper, we provide a comprehensive review of knowledge graph embedding techniques.",
+    "authors": ["Quan Wang", "Zhendong Mao"],
+    "year": 2017,
+    "venue": "TKDE",
+    "citations_count": 6700,
+    "citations": []
+  },
+  {
+    "paper_id": "paper_014",
+    "title": "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators",
+    "abstract": "We introduce ELECTRA, a new pre-training approach that trains two transformer models: a generator and a discriminator. The discriminator learns to detect tokens that were replaced by generator samples.",
+    "authors": ["Kevin Clark", "Minh-Thang Luong"],
+    "year": 2020,
+    "venue": "ICLR",
+    "citations_count": 3900,
+    "citations": ["paper_002"]
+  },
+  {
+    "paper_id": "paper_015",
+    "title": "Graph-based Semi-Supervised Learning: A Comprehensive Review",
+    "abstract": "Semi-supervised learning (SSL) combines labeled and unlabeled data during training. Graph-based SSL constructs a graph where nodes are labeled and unlabeled examples.",
+    "authors": ["Xiaojin Zhu", "Zoubin Ghahramani"],
+    "year": 2019,
+    "venue": "Survey Paper",
+    "citations_count": 2800,
+    "citations": ["paper_005", "paper_006"]
+  }
+]
